@@ -1,0 +1,19 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff;
+    text-align: center;
+    padding: 50px;
+}
+
+.yellow {
+    color: rgb(246, 250, 5);
+}
+
+.green {
+    color: rgb(12, 148, 87);
+}
+
+h2 {
+    color: blue;
+}
